@@ -1,6 +1,6 @@
 # Looped Transformers: When Does Recurrence Pay Off?
 
-[All 109 cited works](REFERENCES.md) · [BibTeX](references.bib) · [Taxonomy](#taxonomy) · [Evidence and deployment](#evidence-and-deployment) · [Theory](#theoretical-results)
+[Paper (arXiv)](https://arxiv.org/abs/2611.35712) · [All 109 cited works](REFERENCES.md) · [BibTeX](references.bib) · [Taxonomy](#taxonomy) · [Evidence and deployment](#evidence-and-deployment) · [Theory](#theoretical-results)
 
 This repository accompanies the paper by Minh Le, Truong Giang Doan, Bao-Ngoc Dao, Minh Chu Xuan, Binh Anh Nguyen, Pham Chau Long, Huy Huu Nguyen, Quyen Tran, Quan Dao, Yong Liu, Dimitris N. Metaxas, Jieyang Chen, Yingyan (Celine) Lin, and Linh Ngo Van. The first seven authors contributed equally.
 
