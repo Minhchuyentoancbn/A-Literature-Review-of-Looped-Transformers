@@ -1,6 +1,6 @@
 # References
 
-This index lists all 109 works cited in *Looped Transformers: When Does Recurrence Pay Off?*, including studies of recurrent-depth models, theoretical results, baselines, benchmarks, and other background. Several configurations in the paper may come from one study.
+This index lists all 109 works cited in *Looped Transformers: Architecture, Training, and Inference*, including studies of recurrent-depth models, theoretical results, baselines, benchmarks, and other background. Several configurations in the paper may come from one study.
 
 [Browse by design choice](README.md#taxonomy) · [Download BibTeX](references.bib)
 

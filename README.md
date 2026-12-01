@@ -1,10 +1,16 @@
-# Looped Transformers: When Does Recurrence Pay Off?
+# Looped Transformers: Architecture, Training, and Inference
 
-[Paper (arXiv)](https://arxiv.org/abs/2611.35712) · [All 109 cited works](REFERENCES.md) · [BibTeX](references.bib) · [Taxonomy](#taxonomy) · [Evidence and deployment](#evidence-and-deployment) · [Theory](#theoretical-results)
+This literature collection accompanies our paper [*Looped Transformers: Architecture, Training, and Inference*](https://arxiv.org/abs/2611.35712).
 
-This repository accompanies the paper by Minh Le, Truong Giang Doan, Bao-Ngoc Dao, Minh Chu Xuan, Binh Anh Nguyen, Pham Chau Long, Huy Huu Nguyen, Quyen Tran, Quan Dao, Yong Liu, Dimitris N. Metaxas, Jieyang Chen, Yingyan (Celine) Lin, and Linh Ngo Van. The first seven authors contributed equally.
+A looped Transformer reuses a layer or block to update hidden states along network depth. We organize research on these models by **architecture**, **training**, and **inference**. The collection also covers theoretical foundations, empirical findings, and practical considerations such as memory use and inference latency.
 
-A looped Transformer reuses a layer or block to update hidden states along network depth. The paper asks when the extra computation is worthwhile under a particular parameter, accuracy, memory, or latency budget. The reading list covers fixed-depth models such as ALBERT, adaptive models, and hybrids such as LLoCoT that repeatedly update a latent workspace.
+We aim to keep the collection current as the field evolves. We welcome contributions and suggestions for additional papers through [GitHub issues](https://github.com/ngocdaobao/Awesome-Looped-Transformers/issues) and pull requests.
+
+**Paper authors**
+
+Minh Le, Truong Giang Doan, Bao-Ngoc Dao, Minh Chu Xuan, Binh Anh Nguyen, Pham Chau Long, Huy Huu Nguyen, Quyen Tran, Quan Dao, Yong Liu, Dimitris N. Metaxas, Jieyang Chen, Yingyan (Celine) Lin, and Linh Ngo Van. The first seven authors contributed equally.
+
+[All 109 cited works](REFERENCES.md) · [BibTeX](references.bib) · [Taxonomy](#taxonomy) · [Evidence and deployment](#evidence-and-deployment) · [Theory](#theoretical-results)
 
 ## Taxonomy
 
