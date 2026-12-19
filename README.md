@@ -10,7 +10,7 @@ We aim to keep the collection current as the field evolves. We welcome contribut
 
 Minh Le, Truong Giang Doan, Bao-Ngoc Dao, Minh Chu Xuan, Binh Anh Nguyen, Pham Chau Long, Huy Huu Nguyen, Quyen Tran, Quan Dao, Yong Liu, Dimitris N. Metaxas, Jieyang Chen, Yingyan (Celine) Lin, and Linh Ngo Van. The first seven authors contributed equally.
 
-[All 109 cited works](REFERENCES.md) · [BibTeX](references.bib) · [Taxonomy](#taxonomy) · [Evidence and deployment](#evidence-and-deployment) · [Theory](#theoretical-results)
+[Cite this paper](#citation) · [All 109 cited works](REFERENCES.md) · [BibTeX](references.bib) · [Taxonomy](#taxonomy) · [Evidence and deployment](#evidence-and-deployment) · [Theory](#theoretical-results)
 
 ## Taxonomy
 
@@ -431,3 +431,16 @@ Appendix D distinguishes parameters constructed to solve a task from parameters 
 An additional paper from the repository’s reading list examines how the choice of readout affects intermediate predictions.
 
 - **[Dense Supervision Is Not Enough: The Readout Blind Spot in Looped Language Models](https://arxiv.org/abs/2606.24898)** — Rituraj Sharma, Tu Vu. (arXiv 2026)
+
+## Citation
+
+If you find this collection useful for your research, please consider citing our paper.
+
+```bibtex
+@article{le2026looped,
+  title={Looped Transformers: Architecture, Training, and Inference},
+  author={Le, Minh and Doan, Truong Giang and Dao, Bao-Ngoc and Xuan, Minh Chu and Nguyen, Binh Anh and Long, Pham Chau and Nguyen, Huy Huu and Tran, Quyen and Dao, Quan and Liu, Yong and others},
+  journal={arXiv preprint arXiv:2611.35712},
+  year={2026}
+}
+```
