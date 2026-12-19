@@ -51,41 +51,47 @@ Appendix D distinguishes parameters constructed to solve a task from parameters 
 
 > Each recurrence reapplies either a single Transformer layer or a block of distinct layers, so equal loop counts can represent different effective depths.
 
-- [**Inner Thinking Transformer: Leveraging Dynamic Depth Scaling to Foster Adaptive Internal Thinking**](https://aclanthology.org/2025.acl-long.1369/) — ACL 2025
-- [**Relaxed Recursive Transformers: Effective Parameter Sharing with Layer-wise LoRA**](https://proceedings.iclr.cc/paper_files/paper/2025/file/54d6a55225cebbdc16fbb0e45c5bdf2b-Paper-Conference.pdf) — ICLR 2025
-- [**RingFormer: Rethinking Recurrent Transformer with Adaptive Level Signals**](https://aclanthology.org/2025.findings-emnlp.1182/) — Findings of EMNLP 2025
-- [**MoEUT: Mixture-of-Experts Universal Transformers**](https://proceedings.neurips.cc/paper_files/paper/2024/file/321387ba926b8e58d3591c0aeb52ffc2-Paper-Conference.pdf) — NeurIPS 2024
-- [**Looped Transformers as Programmable Computers**](https://proceedings.mlr.press/v202/giannou23a.html) — ICML 2023
-- [**Recurrent multiple shared layers in Depth for Neural Machine Translation**](https://arxiv.org/abs/2108.10417) — arXiv 2021
-- [**ALBERT: A Lite BERT for Self-supervised Learning of Language Representations**](https://openreview.net/pdf?id=H1eA7AEtvS) — ICLR 2020
-- [**Recurrent stacking of layers for compact neural machine translation models**](https://ojs.aaai.org/index.php/AAAI/article/view/4590) — AAAI 2019
-- [**Universal Transformers**](https://openreview.net/pdf?id=HyzdRiR9Y7) — ICLR 2019
-- [**MobileLLM: optimizing sub-billion parameter language models for on-device use cases**](https://proceedings.mlr.press/v235/liu24ce.html) — ICML 2024
-- [**Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach**](https://proceedings.neurips.cc/paper_files/paper/2025/file/3b01972cf31e6fa0fe29e4b8b5c2a0a1-Paper-Conference.pdf) — NeurIPS 2025
-- [**Mixture-of-Recursions: Learning Dynamic Recursive Depths for Adaptive Token-Level Computation**](https://proceedings.neurips.cc/paper_files/paper/2025/file/8b08bbf8b420faa6eeb4020720582ec7-Paper-Conference.pdf) — NeurIPS 2025
-- [**Scaling Latent Reasoning via Looped Language Models**](https://arxiv.org/abs/2510.25741) — arXiv 2026
-- [**Parcae: Scaling Laws For Stable Looped Language Models**](https://arxiv.org/abs/2604.12946) — arXiv 2026
+| Paper Title | Year | Conference/Journal |
+| --- | :---: | :---: |
+| [Inner Thinking Transformer: Leveraging Dynamic Depth Scaling to Foster Adaptive Internal Thinking](https://aclanthology.org/2025.acl-long.1369/) | 2025 | ACL |
+| [Relaxed Recursive Transformers: Effective Parameter Sharing with Layer-wise LoRA](https://proceedings.iclr.cc/paper_files/paper/2025/file/54d6a55225cebbdc16fbb0e45c5bdf2b-Paper-Conference.pdf) | 2025 | ICLR |
+| [RingFormer: Rethinking Recurrent Transformer with Adaptive Level Signals](https://aclanthology.org/2025.findings-emnlp.1182/) | 2025 | EMNLP |
+| [MoEUT: Mixture-of-Experts Universal Transformers](https://proceedings.neurips.cc/paper_files/paper/2024/file/321387ba926b8e58d3591c0aeb52ffc2-Paper-Conference.pdf) | 2024 | NeurIPS |
+| [Looped Transformers as Programmable Computers](https://proceedings.mlr.press/v202/giannou23a.html) | 2023 | ICML |
+| [Recurrent multiple shared layers in Depth for Neural Machine Translation](https://arxiv.org/abs/2108.10417) | 2021 | arXiv |
+| [ALBERT: A Lite BERT for Self-supervised Learning of Language Representations](https://openreview.net/pdf?id=H1eA7AEtvS) | 2020 | ICLR |
+| [Recurrent stacking of layers for compact neural machine translation models](https://ojs.aaai.org/index.php/AAAI/article/view/4590) | 2019 | AAAI |
+| [Universal Transformers](https://openreview.net/pdf?id=HyzdRiR9Y7) | 2019 | ICLR |
+| [MobileLLM: optimizing sub-billion parameter language models for on-device use cases](https://proceedings.mlr.press/v235/liu24ce.html) | 2024 | ICML |
+| [Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach](https://proceedings.neurips.cc/paper_files/paper/2025/file/3b01972cf31e6fa0fe29e4b8b5c2a0a1-Paper-Conference.pdf) | 2025 | NeurIPS |
+| [Mixture-of-Recursions: Learning Dynamic Recursive Depths for Adaptive Token-Level Computation](https://proceedings.neurips.cc/paper_files/paper/2025/file/8b08bbf8b420faa6eeb4020720582ec7-Paper-Conference.pdf) | 2025 | NeurIPS |
+| [Scaling Latent Reasoning via Looped Language Models](https://arxiv.org/abs/2510.25741) | 2026 | arXiv |
+| [Parcae: Scaling Laws For Stable Looped Language Models](https://arxiv.org/abs/2604.12946) | 2026 | arXiv |
 
 #### Placement and order
 
 > Recurrence can span most of the network or sit within an internal core; shared layers can follow sequential, cyclic, or reversed-cyclic reuse orders. Parallel loop architectures modify cross-loop dependencies to allow overlapping computation.
 
-- [**LoopCoder-v2: Only Loop Once for Efficient Test-Time Computation Scaling**](https://arxiv.org/abs/2606.18023) — arXiv 2026
-- [**Parcae: Scaling Laws For Stable Looped Language Models**](https://arxiv.org/abs/2604.12946) — arXiv 2026
-- [**Encode, Think, Decode: Scaling test-time reasoning with recursive latent thoughts**](https://arxiv.org/abs/2510.07358) — arXiv 2025
-- [**Mixture-of-Recursions: Learning Dynamic Recursive Depths for Adaptive Token-Level Computation**](https://proceedings.neurips.cc/paper_files/paper/2025/file/8b08bbf8b420faa6eeb4020720582ec7-Paper-Conference.pdf) — NeurIPS 2025
-- [**Parallel Loop Transformer for Efficient Test-Time Computation Scaling**](https://arxiv.org/abs/2510.24824) — arXiv 2025
-- [**Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach**](https://proceedings.neurips.cc/paper_files/paper/2025/file/3b01972cf31e6fa0fe29e4b8b5c2a0a1-Paper-Conference.pdf) — NeurIPS 2025
-- [**Lessons on Parameter Sharing across Layers in Transformers**](https://aclanthology.org/2023.sustainlp-1.5.pdf) — SustaiNLP 2023
-- [**Subformer: Exploring Weight Sharing for Parameter Efficiency in Generative Transformers**](https://aclanthology.org/2021.findings-emnlp.344.pdf) — Findings of EMNLP 2021
-- [**ALBERT: A Lite BERT for Self-supervised Learning of Language Representations**](https://openreview.net/pdf?id=H1eA7AEtvS) — ICLR 2020
+| Paper Title | Year | Conference/Journal |
+| --- | :---: | :---: |
+| [LoopCoder-v2: Only Loop Once for Efficient Test-Time Computation Scaling](https://arxiv.org/abs/2606.18023) | 2026 | arXiv |
+| [Parcae: Scaling Laws For Stable Looped Language Models](https://arxiv.org/abs/2604.12946) | 2026 | arXiv |
+| [Encode, Think, Decode: Scaling test-time reasoning with recursive latent thoughts](https://arxiv.org/abs/2510.07358) | 2025 | arXiv |
+| [Mixture-of-Recursions: Learning Dynamic Recursive Depths for Adaptive Token-Level Computation](https://proceedings.neurips.cc/paper_files/paper/2025/file/8b08bbf8b420faa6eeb4020720582ec7-Paper-Conference.pdf) | 2025 | NeurIPS |
+| [Parallel Loop Transformer for Efficient Test-Time Computation Scaling](https://arxiv.org/abs/2510.24824) | 2025 | arXiv |
+| [Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach](https://proceedings.neurips.cc/paper_files/paper/2025/file/3b01972cf31e6fa0fe29e4b8b5c2a0a1-Paper-Conference.pdf) | 2025 | NeurIPS |
+| [Lessons on Parameter Sharing across Layers in Transformers](https://aclanthology.org/2023.sustainlp-1.5.pdf) | 2023 | SustaiNLP |
+| [Subformer: Exploring Weight Sharing for Parameter Efficiency in Generative Transformers](https://aclanthology.org/2021.findings-emnlp.344.pdf) | 2021 | EMNLP |
+| [ALBERT: A Lite BERT for Self-supervised Learning of Language Representations](https://openreview.net/pdf?id=H1eA7AEtvS) | 2020 | ICLR |
 
 #### Coupled recurrence
 
 > Hierarchical Reasoning Model (HRM) and HRM-Text couple low-level and high-level modules with separate states, performing multiple low-level updates for each high-level update.
 
-- [**Hierarchical Reasoning Model**](https://arxiv.org/abs/2506.21734) — arXiv 2026
-- [**HRM-Text: Efficient Pretraining Beyond Scaling**](https://arxiv.org/pdf/2605.20613) — arXiv 2026
+| Paper Title | Year | Conference/Journal |
+| --- | :---: | :---: |
+| [Hierarchical Reasoning Model](https://arxiv.org/abs/2506.21734) | 2026 | arXiv |
+| [HRM-Text: Efficient Pretraining Beyond Scaling](https://arxiv.org/pdf/2605.20613) | 2026 | arXiv |
 
 ### Parameter Sharing
 
@@ -95,35 +101,41 @@ Appendix D distinguishes parameters constructed to solve a task from parameters 
 
 > Attention parameters, feed-forward parameters, or both can be shared across recurrent applications.
 
-- [**MoEUT: Mixture-of-Experts Universal Transformers**](https://proceedings.neurips.cc/paper_files/paper/2024/file/321387ba926b8e58d3591c0aeb52ffc2-Paper-Conference.pdf) — NeurIPS 2024
-- [**Subformer: Exploring Weight Sharing for Parameter Efficiency in Generative Transformers**](https://aclanthology.org/2021.findings-emnlp.344.pdf) — Findings of EMNLP 2021
-- [**ALBERT: A Lite BERT for Self-supervised Learning of Language Representations**](https://openreview.net/pdf?id=H1eA7AEtvS) — ICLR 2020
-- [**Universal Transformers**](https://openreview.net/pdf?id=HyzdRiR9Y7) — ICLR 2019
-- [**MobileLLM: optimizing sub-billion parameter language models for on-device use cases**](https://proceedings.mlr.press/v235/liu24ce.html) — ICML 2024
-- [**Recurrent stacking of layers for compact neural machine translation models**](https://ojs.aaai.org/index.php/AAAI/article/view/4590) — AAAI 2019
-- [**Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach**](https://proceedings.neurips.cc/paper_files/paper/2025/file/3b01972cf31e6fa0fe29e4b8b5c2a0a1-Paper-Conference.pdf) — NeurIPS 2025
+| Paper Title | Year | Conference/Journal |
+| --- | :---: | :---: |
+| [MoEUT: Mixture-of-Experts Universal Transformers](https://proceedings.neurips.cc/paper_files/paper/2024/file/321387ba926b8e58d3591c0aeb52ffc2-Paper-Conference.pdf) | 2024 | NeurIPS |
+| [Subformer: Exploring Weight Sharing for Parameter Efficiency in Generative Transformers](https://aclanthology.org/2021.findings-emnlp.344.pdf) | 2021 | EMNLP |
+| [ALBERT: A Lite BERT for Self-supervised Learning of Language Representations](https://openreview.net/pdf?id=H1eA7AEtvS) | 2020 | ICLR |
+| [Universal Transformers](https://openreview.net/pdf?id=HyzdRiR9Y7) | 2019 | ICLR |
+| [MobileLLM: optimizing sub-billion parameter language models for on-device use cases](https://proceedings.mlr.press/v235/liu24ce.html) | 2024 | ICML |
+| [Recurrent stacking of layers for compact neural machine translation models](https://ojs.aaai.org/index.php/AAAI/article/view/4590) | 2019 | AAAI |
+| [Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach](https://proceedings.neurips.cc/paper_files/paper/2025/file/3b01972cf31e6fa0fe29e4b8b5c2a0a1-Paper-Conference.pdf) | 2025 | NeurIPS |
 
 #### Iteration-specific parameters
 
 > A shared core can be augmented with depth-specific low-rank corrections, learned iteration signals, hyper-connections, or recursion-specific routing parameters.
 
-- [**Hyperloop Transformers**](https://arxiv.org/abs/2604.21254) — arXiv 2026
-- [**MeSH: Memory-as-State-Highways for Recursive Transformers**](https://proceedings.iclr.cc/paper_files/paper/2026/file/ef12378d988ef4dac37b200d1906056a-Paper-Conference.pdf) — ICLR 2026
-- [**Inner Thinking Transformer: Leveraging Dynamic Depth Scaling to Foster Adaptive Internal Thinking**](https://aclanthology.org/2025.acl-long.1369/) — ACL 2025
-- [**Mixture-of-Recursions: Learning Dynamic Recursive Depths for Adaptive Token-Level Computation**](https://proceedings.neurips.cc/paper_files/paper/2025/file/8b08bbf8b420faa6eeb4020720582ec7-Paper-Conference.pdf) — NeurIPS 2025
-- [**Relaxed Recursive Transformers: Effective Parameter Sharing with Layer-wise LoRA**](https://proceedings.iclr.cc/paper_files/paper/2025/file/54d6a55225cebbdc16fbb0e45c5bdf2b-Paper-Conference.pdf) — ICLR 2025
-- [**RingFormer: Rethinking Recurrent Transformer with Adaptive Level Signals**](https://aclanthology.org/2025.findings-emnlp.1182/) — Findings of EMNLP 2025
+| Paper Title | Year | Conference/Journal |
+| --- | :---: | :---: |
+| [Hyperloop Transformers](https://arxiv.org/abs/2604.21254) | 2026 | arXiv |
+| [MeSH: Memory-as-State-Highways for Recursive Transformers](https://proceedings.iclr.cc/paper_files/paper/2026/file/ef12378d988ef4dac37b200d1906056a-Paper-Conference.pdf) | 2026 | ICLR |
+| [Inner Thinking Transformer: Leveraging Dynamic Depth Scaling to Foster Adaptive Internal Thinking](https://aclanthology.org/2025.acl-long.1369/) | 2025 | ACL |
+| [Mixture-of-Recursions: Learning Dynamic Recursive Depths for Adaptive Token-Level Computation](https://proceedings.neurips.cc/paper_files/paper/2025/file/8b08bbf8b420faa6eeb4020720582ec7-Paper-Conference.pdf) | 2025 | NeurIPS |
+| [Relaxed Recursive Transformers: Effective Parameter Sharing with Layer-wise LoRA](https://proceedings.iclr.cc/paper_files/paper/2025/file/54d6a55225cebbdc16fbb0e45c5bdf2b-Paper-Conference.pdf) | 2025 | ICLR |
+| [RingFormer: Rethinking Recurrent Transformer with Adaptive Level Signals](https://aclanthology.org/2025.findings-emnlp.1182/) | 2025 | EMNLP |
 
 #### Iteration conditioning and expert selection
 
 > Timestep or level signals, progress and step-size conditioning, and changing expert selections allow a shared core to perform different computations at successive depths.
 
-- [**LoopFormer: Elastic-Depth Looped Transformers for Latent Reasoning via Shortcut Modulation**](https://openreview.net/pdf?id=RzYXb5YWBs) — ICLR 2026
-- [**On Expressive Power of Looped Transformers: Theoretical Analysis and Enhancement via Timestep Encoding**](https://proceedings.mlr.press/v267/xu25x.html) — ICML 2025
-- [**RingFormer: Rethinking Recurrent Transformer with Adaptive Level Signals**](https://aclanthology.org/2025.findings-emnlp.1182/) — Findings of EMNLP 2025
-- [**MoEUT: Mixture-of-Experts Universal Transformers**](https://proceedings.neurips.cc/paper_files/paper/2024/file/321387ba926b8e58d3591c0aeb52ffc2-Paper-Conference.pdf) — NeurIPS 2024
-- [**Sparse Universal Transformer**](https://aclanthology.org/2023.emnlp-main.12/) — EMNLP 2023
-- [**Universal Transformers**](https://openreview.net/pdf?id=HyzdRiR9Y7) — ICLR 2019
+| Paper Title | Year | Conference/Journal |
+| --- | :---: | :---: |
+| [LoopFormer: Elastic-Depth Looped Transformers for Latent Reasoning via Shortcut Modulation](https://openreview.net/pdf?id=RzYXb5YWBs) | 2026 | ICLR |
+| [On Expressive Power of Looped Transformers: Theoretical Analysis and Enhancement via Timestep Encoding](https://proceedings.mlr.press/v267/xu25x.html) | 2025 | ICML |
+| [RingFormer: Rethinking Recurrent Transformer with Adaptive Level Signals](https://aclanthology.org/2025.findings-emnlp.1182/) | 2025 | EMNLP |
+| [MoEUT: Mixture-of-Experts Universal Transformers](https://proceedings.neurips.cc/paper_files/paper/2024/file/321387ba926b8e58d3591c0aeb52ffc2-Paper-Conference.pdf) | 2024 | NeurIPS |
+| [Sparse Universal Transformer](https://aclanthology.org/2023.emnlp-main.12/) | 2023 | EMNLP |
+| [Universal Transformers](https://openreview.net/pdf?id=HyzdRiR9Y7) | 2019 | ICLR |
 
 ### State and Information Flow
 
@@ -133,30 +145,36 @@ Appendix D distinguishes parameters constructed to solve a task from parameters 
 
 > Input representations can initialize the recurrent state once or remain available through persistent conditioning at every update.
 
-- [**Parcae: Scaling Laws For Stable Looped Language Models**](https://arxiv.org/abs/2604.12946) — arXiv 2026
-- [**Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach**](https://proceedings.neurips.cc/paper_files/paper/2025/file/3b01972cf31e6fa0fe29e4b8b5c2a0a1-Paper-Conference.pdf) — NeurIPS 2025
-- [**Looped Transformers are Better at Learning Learning Algorithms**](https://proceedings.iclr.cc/paper_files/paper/2024/file/b8402301e7f06bdc97a31bfaa653dc32-Paper-Conference.pdf) — ICLR 2024
-- [**ALBERT: A Lite BERT for Self-supervised Learning of Language Representations**](https://openreview.net/pdf?id=H1eA7AEtvS) — ICLR 2020
+| Paper Title | Year | Conference/Journal |
+| --- | :---: | :---: |
+| [Parcae: Scaling Laws For Stable Looped Language Models](https://arxiv.org/abs/2604.12946) | 2026 | arXiv |
+| [Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach](https://proceedings.neurips.cc/paper_files/paper/2025/file/3b01972cf31e6fa0fe29e4b8b5c2a0a1-Paper-Conference.pdf) | 2025 | NeurIPS |
+| [Looped Transformers are Better at Learning Learning Algorithms](https://proceedings.iclr.cc/paper_files/paper/2024/file/b8402301e7f06bdc97a31bfaa653dc32-Paper-Conference.pdf) | 2024 | ICLR |
+| [ALBERT: A Lite BERT for Self-supervised Learning of Language Representations](https://openreview.net/pdf?id=H1eA7AEtvS) | 2020 | ICLR |
 
 #### Updates and feedback
 
 > Gates, routing weights, and constrained state mixing control recurrent updates. DiscoLoop feeds probability-weighted token embeddings into the evolving hidden state, while PonderLM accumulates them in the input representation supplied to subsequent model calls.
 
-- [**DiscoLoop: Looping Discrete Embeddings and Continuous Hidden States for Multi-hop Reasoning**](https://arxiv.org/pdf/2607.00341) — arXiv 2026
-- [**Parcae: Scaling Laws For Stable Looped Language Models**](https://arxiv.org/abs/2604.12946) — arXiv 2026
-- [**PonderLM: Pretraining Language Models to Ponder in Continuous Space**](https://proceedings.iclr.cc/paper_files/paper/2026/file/94572a66c6b0710c5263f15d8ef6b463-Paper-Conference.pdf) — ICLR 2026
-- [**Inner Thinking Transformer: Leveraging Dynamic Depth Scaling to Foster Adaptive Internal Thinking**](https://aclanthology.org/2025.acl-long.1369/) — ACL 2025
-- [**Investigating Recurrent Transformers with Dynamic Halt**](https://arxiv.org/pdf/2402.00976) — arXiv 2025
-- [**Mixture-of-Recursions: Learning Dynamic Recursive Depths for Adaptive Token-Level Computation**](https://proceedings.neurips.cc/paper_files/paper/2025/file/8b08bbf8b420faa6eeb4020720582ec7-Paper-Conference.pdf) — NeurIPS 2025
+| Paper Title | Year | Conference/Journal |
+| --- | :---: | :---: |
+| [DiscoLoop: Looping Discrete Embeddings and Continuous Hidden States for Multi-hop Reasoning](https://arxiv.org/pdf/2607.00341) | 2026 | arXiv |
+| [Parcae: Scaling Laws For Stable Looped Language Models](https://arxiv.org/abs/2604.12946) | 2026 | arXiv |
+| [PonderLM: Pretraining Language Models to Ponder in Continuous Space](https://proceedings.iclr.cc/paper_files/paper/2026/file/94572a66c6b0710c5263f15d8ef6b463-Paper-Conference.pdf) | 2026 | ICLR |
+| [Inner Thinking Transformer: Leveraging Dynamic Depth Scaling to Foster Adaptive Internal Thinking](https://aclanthology.org/2025.acl-long.1369/) | 2025 | ACL |
+| [Investigating Recurrent Transformers with Dynamic Halt](https://arxiv.org/pdf/2402.00976) | 2025 | arXiv |
+| [Mixture-of-Recursions: Learning Dynamic Recursive Depths for Adaptive Token-Level Computation](https://proceedings.neurips.cc/paper_files/paper/2025/file/8b08bbf8b420faa6eeb4020720582ec7-Paper-Conference.pdf) | 2025 | NeurIPS |
 
 #### State organization
 
 > Recurrent state can use a memory buffer, parallel residual streams, or representations at multiple sequence resolutions to carry information between updates.
 
-- [**Hyperloop Transformers**](https://arxiv.org/abs/2604.21254) — arXiv 2026
-- [**MeSH: Memory-as-State-Highways for Recursive Transformers**](https://proceedings.iclr.cc/paper_files/paper/2026/file/ef12378d988ef4dac37b200d1906056a-Paper-Conference.pdf) — ICLR 2026
-- [**SpiralFormer: Looped Transformers Can Learn Hierarchical Dependencies via Multi-Resolution Recursion**](https://arxiv.org/pdf/2602.11698) — arXiv 2026
-- [**From Chain-of-Thought to Loops: Non-Autoregressive Latent Reasoning via Looped Transformers**](https://arxiv.org/abs/2610.11472) — arXiv 2026
+| Paper Title | Year | Conference/Journal |
+| --- | :---: | :---: |
+| [Hyperloop Transformers](https://arxiv.org/abs/2604.21254) | 2026 | arXiv |
+| [MeSH: Memory-as-State-Highways for Recursive Transformers](https://proceedings.iclr.cc/paper_files/paper/2026/file/ef12378d988ef4dac37b200d1906056a-Paper-Conference.pdf) | 2026 | ICLR |
+| [SpiralFormer: Looped Transformers Can Learn Hierarchical Dependencies via Multi-Resolution Recursion](https://arxiv.org/pdf/2602.11698) | 2026 | arXiv |
+| [From Chain-of-Thought to Loops: Non-Autoregressive Latent Reasoning via Looped Transformers](https://arxiv.org/abs/2610.11472) | 2026 | arXiv |
 
 ## Training
 
@@ -170,21 +188,25 @@ Appendix D distinguishes parameters constructed to solve a task from parameters 
 
 > Shared recurrent computation is learned from the beginning of model training.
 
-- [**Closing the Loop: Practical Training Recipes for Looped Language Models**](https://arxiv.org/pdf/2610.00673) — arXiv 2026
-- [**Parcae: Scaling Laws For Stable Looped Language Models**](https://arxiv.org/abs/2604.12946) — arXiv 2026
-- [**Scaling Latent Reasoning via Looped Language Models**](https://arxiv.org/pdf/2510.25741) — arXiv 2026
-- [**Mixture-of-Recursions: Learning Dynamic Recursive Depths for Adaptive Token-Level Computation**](https://proceedings.neurips.cc/paper_files/paper/2025/file/8b08bbf8b420faa6eeb4020720582ec7-Paper-Conference.pdf) — NeurIPS 2025
-- [**Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach**](https://proceedings.neurips.cc/paper_files/paper/2025/file/3b01972cf31e6fa0fe29e4b8b5c2a0a1-Paper-Conference.pdf) — NeurIPS 2025
+| Paper Title | Year | Conference/Journal |
+| --- | :---: | :---: |
+| [Closing the Loop: Practical Training Recipes for Looped Language Models](https://arxiv.org/pdf/2610.00673) | 2026 | arXiv |
+| [Parcae: Scaling Laws For Stable Looped Language Models](https://arxiv.org/abs/2604.12946) | 2026 | arXiv |
+| [Scaling Latent Reasoning via Looped Language Models](https://arxiv.org/pdf/2510.25741) | 2026 | arXiv |
+| [Mixture-of-Recursions: Learning Dynamic Recursive Depths for Adaptive Token-Level Computation](https://proceedings.neurips.cc/paper_files/paper/2025/file/8b08bbf8b420faa6eeb4020720582ec7-Paper-Conference.pdf) | 2025 | NeurIPS |
+| [Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach](https://proceedings.neurips.cc/paper_files/paper/2025/file/3b01972cf31e6fa0fe29e4b8b5c2a0a1-Paper-Conference.pdf) | 2025 | NeurIPS |
 
 #### Retrofitting
 
 > Pretrained layers are converted into recurrent computation, with options for further training or reuse of frozen parameters.
 
-- [**Closing the Loop: Practical Training Recipes for Looped Language Models**](https://arxiv.org/pdf/2610.00673) — arXiv 2026
-- [**Training-Free Looped Transformers**](https://arxiv.org/pdf/2605.23872) — arXiv 2026
-- [**Encode, Think, Decode: Scaling test-time reasoning with recursive latent thoughts**](https://arxiv.org/abs/2510.07358) — arXiv 2025
-- [**Relaxed Recursive Transformers: Effective Parameter Sharing with Layer-wise LoRA**](https://proceedings.iclr.cc/paper_files/paper/2025/file/54d6a55225cebbdc16fbb0e45c5bdf2b-Paper-Conference.pdf) — ICLR 2025
-- [**Teaching Pretrained Language Models to Think Deeper with Retrofitted Recurrence**](https://openreview.net/pdf?id=Oq3Xblt0x1) — NeurIPS Efficient Reasoning Workshop 2025
+| Paper Title | Year | Conference/Journal |
+| --- | :---: | :---: |
+| [Closing the Loop: Practical Training Recipes for Looped Language Models](https://arxiv.org/pdf/2610.00673) | 2026 | arXiv |
+| [Training-Free Looped Transformers](https://arxiv.org/pdf/2605.23872) | 2026 | arXiv |
+| [Encode, Think, Decode: Scaling test-time reasoning with recursive latent thoughts](https://arxiv.org/abs/2510.07358) | 2025 | arXiv |
+| [Relaxed Recursive Transformers: Effective Parameter Sharing with Layer-wise LoRA](https://proceedings.iclr.cc/paper_files/paper/2025/file/54d6a55225cebbdc16fbb0e45c5bdf2b-Paper-Conference.pdf) | 2025 | ICLR |
+| [Teaching Pretrained Language Models to Think Deeper with Retrofitted Recurrence](https://openreview.net/pdf?id=Oq3Xblt0x1) | 2025 | NeurIPS Efficient Reasoning Workshop |
 
 ### Training-Depth Exposure
 
@@ -194,30 +216,34 @@ Appendix D distinguishes parameters constructed to solve a task from parameters 
 
 > Training can execute a fixed recurrence count, sample depths, or route tokens under depth and capacity constraints. In RL-Halting, training unrolls to a depth cap to construct a stopping distribution, while the prediction loss is evaluated at a sampled exit.
 
-- [**Closing the Loop: Practical Training Recipes for Looped Language Models**](https://arxiv.org/pdf/2610.00673) — arXiv 2026
-- [**How Much Is One Recurrence Worth? Iso-Depth Scaling Laws for Looped Language Models**](https://arxiv.org/abs/2604.21106) — arXiv 2026
-- [**HRM-Text: Efficient Pretraining Beyond Scaling**](https://arxiv.org/pdf/2605.20613) — arXiv 2026
-- [**LoopFormer: Elastic-Depth Looped Transformers for Latent Reasoning via Shortcut Modulation**](https://openreview.net/pdf?id=RzYXb5YWBs) — ICLR 2026
-- [**LoopMTP: A looped transformer guided by latent multi-token prediction**](https://arxiv.org/pdf/2608.03624) — arXiv 2026
-- [**Parcae: Scaling Laws For Stable Looped Language Models**](https://arxiv.org/abs/2604.12946) — arXiv 2026
-- [**Stabilizing Extrapolation in Looped Transformers via Learned Stochastic Stopping**](https://openreview.net/forum?id=xExWu1Bhuw) — AdaptFM 2026
-- [**Encode, Think, Decode: Scaling test-time reasoning with recursive latent thoughts**](https://arxiv.org/abs/2510.07358) — arXiv 2025
-- [**Mixture-of-Recursions: Learning Dynamic Recursive Depths for Adaptive Token-Level Computation**](https://proceedings.neurips.cc/paper_files/paper/2025/file/8b08bbf8b420faa6eeb4020720582ec7-Paper-Conference.pdf) — NeurIPS 2025
-- [**Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach**](https://proceedings.neurips.cc/paper_files/paper/2025/file/3b01972cf31e6fa0fe29e4b8b5c2a0a1-Paper-Conference.pdf) — NeurIPS 2025
-- [**ALBERT: A Lite BERT for Self-supervised Learning of Language Representations**](https://openreview.net/forum?id=H1eA7AEtvS) — ICLR 2020
-- [**MobileLLM: optimizing sub-billion parameter language models for on-device use cases**](https://proceedings.mlr.press/v235/liu24ce.html) — ICML 2024
-- [**Scaling Latent Reasoning via Looped Language Models**](https://arxiv.org/abs/2510.25741) — arXiv 2026
-- [**Loop, Think, & Generalize: Implicit Reasoning in Recurrent-Depth Transformers**](https://openreview.net/forum?id=8fz7WRThKL) — COLM 2026
+| Paper Title | Year | Conference/Journal |
+| --- | :---: | :---: |
+| [Closing the Loop: Practical Training Recipes for Looped Language Models](https://arxiv.org/pdf/2610.00673) | 2026 | arXiv |
+| [How Much Is One Recurrence Worth? Iso-Depth Scaling Laws for Looped Language Models](https://arxiv.org/abs/2604.21106) | 2026 | arXiv |
+| [HRM-Text: Efficient Pretraining Beyond Scaling](https://arxiv.org/pdf/2605.20613) | 2026 | arXiv |
+| [LoopFormer: Elastic-Depth Looped Transformers for Latent Reasoning via Shortcut Modulation](https://openreview.net/pdf?id=RzYXb5YWBs) | 2026 | ICLR |
+| [LoopMTP: A looped transformer guided by latent multi-token prediction](https://arxiv.org/pdf/2608.03624) | 2026 | arXiv |
+| [Parcae: Scaling Laws For Stable Looped Language Models](https://arxiv.org/abs/2604.12946) | 2026 | arXiv |
+| [Stabilizing Extrapolation in Looped Transformers via Learned Stochastic Stopping](https://openreview.net/forum?id=xExWu1Bhuw) | 2026 | AdaptFM |
+| [Encode, Think, Decode: Scaling test-time reasoning with recursive latent thoughts](https://arxiv.org/abs/2510.07358) | 2025 | arXiv |
+| [Mixture-of-Recursions: Learning Dynamic Recursive Depths for Adaptive Token-Level Computation](https://proceedings.neurips.cc/paper_files/paper/2025/file/8b08bbf8b420faa6eeb4020720582ec7-Paper-Conference.pdf) | 2025 | NeurIPS |
+| [Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach](https://proceedings.neurips.cc/paper_files/paper/2025/file/3b01972cf31e6fa0fe29e4b8b5c2a0a1-Paper-Conference.pdf) | 2025 | NeurIPS |
+| [ALBERT: A Lite BERT for Self-supervised Learning of Language Representations](https://openreview.net/forum?id=H1eA7AEtvS) | 2020 | ICLR |
+| [MobileLLM: optimizing sub-billion parameter language models for on-device use cases](https://proceedings.mlr.press/v235/liu24ce.html) | 2024 | ICML |
+| [Scaling Latent Reasoning via Looped Language Models](https://arxiv.org/abs/2510.25741) | 2026 | arXiv |
+| [Loop, Think, & Generalize: Implicit Reasoning in Recurrent-Depth Transformers](https://openreview.net/forum?id=8fz7WRThKL) | 2026 | COLM |
 
 #### Depth variation
 
 > Recurrence counts or their sampling distributions can follow a training schedule. Task-derived counts can also assign different depths to individual examples.
 
-- [**Enhancing Auto-regressive Chain-of-Thought through Loop-Aligned Reasoning**](https://aclanthology.org/2026.eacl-long.97.pdf) — EACL 2026
-- [**Scaling Latent Reasoning via Looped Language Models**](https://arxiv.org/pdf/2510.25741) — arXiv 2026
-- [**Looped Transformers for Length Generalization**](https://proceedings.iclr.cc/paper_files/paper/2025/file/25cc3adf8c85f7c70989cb8a97a691a7-Paper-Conference.pdf) — ICLR 2025
-- [**Teaching Pretrained Language Models to Think Deeper with Retrofitted Recurrence**](https://openreview.net/pdf?id=Oq3Xblt0x1) — NeurIPS Efficient Reasoning Workshop 2025
-- [**Looped Transformers are Better at Learning Learning Algorithms**](https://proceedings.iclr.cc/paper_files/paper/2024/file/b8402301e7f06bdc97a31bfaa653dc32-Paper-Conference.pdf) — ICLR 2024
+| Paper Title | Year | Conference/Journal |
+| --- | :---: | :---: |
+| [Enhancing Auto-regressive Chain-of-Thought through Loop-Aligned Reasoning](https://aclanthology.org/2026.eacl-long.97.pdf) | 2026 | EACL |
+| [Scaling Latent Reasoning via Looped Language Models](https://arxiv.org/pdf/2510.25741) | 2026 | arXiv |
+| [Looped Transformers for Length Generalization](https://proceedings.iclr.cc/paper_files/paper/2025/file/25cc3adf8c85f7c70989cb8a97a691a7-Paper-Conference.pdf) | 2025 | ICLR |
+| [Teaching Pretrained Language Models to Think Deeper with Retrofitted Recurrence](https://openreview.net/pdf?id=Oq3Xblt0x1) | 2025 | NeurIPS Efficient Reasoning Workshop |
+| [Looped Transformers are Better at Learning Learning Algorithms](https://proceedings.iclr.cc/paper_files/paper/2024/file/b8402301e7f06bdc97a31bfaa653dc32-Paper-Conference.pdf) | 2024 | ICLR |
 
 ### Supervision and Objectives
 
@@ -227,56 +253,66 @@ Appendix D distinguishes parameters constructed to solve a task from parameters 
 
 > Prediction losses can supervise the final iteration, a selected window, multiple intermediate predictions, or supervision-segment boundaries. Weights can be fixed or derived from learned exit probabilities; RL-Halting evaluates the task loss at a sampled exit.
 
-- [**Closing the Loop: Practical Training Recipes for Looped Language Models**](https://arxiv.org/pdf/2610.00673) — arXiv 2026
-- [**HRM-Text: Efficient Pretraining Beyond Scaling**](https://arxiv.org/pdf/2605.20613) — arXiv 2026
-- [**LoopFormer: Elastic-Depth Looped Transformers for Latent Reasoning via Shortcut Modulation**](https://openreview.net/pdf?id=RzYXb5YWBs) — ICLR 2026
-- [**Scaling Latent Reasoning via Looped Language Models**](https://arxiv.org/pdf/2510.25741) — arXiv 2026
-- [**Stabilizing Extrapolation in Looped Transformers via Learned Stochastic Stopping**](https://openreview.net/forum?id=xExWu1Bhuw) — AdaptFM 2026
-- [**Less is More: Recursive Reasoning with Tiny Networks**](https://arxiv.org/pdf/2510.04871) — arXiv 2025
-- [**Looped Transformers for Length Generalization**](https://proceedings.iclr.cc/paper_files/paper/2025/file/25cc3adf8c85f7c70989cb8a97a691a7-Paper-Conference.pdf) — ICLR 2025
-- [**Mixture-of-Recursions: Learning Dynamic Recursive Depths for Adaptive Token-Level Computation**](https://proceedings.neurips.cc/paper_files/paper/2025/file/8b08bbf8b420faa6eeb4020720582ec7-Paper-Conference.pdf) — NeurIPS 2025
-- [**Relaxed Recursive Transformers: Effective Parameter Sharing with Layer-wise LoRA**](https://proceedings.iclr.cc/paper_files/paper/2025/file/54d6a55225cebbdc16fbb0e45c5bdf2b-Paper-Conference.pdf) — ICLR 2025
-- [**Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach**](https://proceedings.neurips.cc/paper_files/paper/2025/file/3b01972cf31e6fa0fe29e4b8b5c2a0a1-Paper-Conference.pdf) — NeurIPS 2025
-- [**Teaching Pretrained Language Models to Think Deeper with Retrofitted Recurrence**](https://openreview.net/pdf?id=Oq3Xblt0x1) — NeurIPS Efficient Reasoning Workshop 2025
-- [**Looped Transformers are Better at Learning Learning Algorithms**](https://proceedings.iclr.cc/paper_files/paper/2024/file/b8402301e7f06bdc97a31bfaa653dc32-Paper-Conference.pdf) — ICLR 2024
-- [**ALBERT: A Lite BERT for Self-supervised Learning of Language Representations**](https://openreview.net/forum?id=H1eA7AEtvS) — ICLR 2020
-- [**MobileLLM: optimizing sub-billion parameter language models for on-device use cases**](https://proceedings.mlr.press/v235/liu24ce.html) — ICML 2024
-- [**Parcae: Scaling Laws For Stable Looped Language Models**](https://arxiv.org/abs/2604.12946) — arXiv 2026
-- [**Enhancing Auto-regressive Chain-of-Thought through Loop-Aligned Reasoning**](https://aclanthology.org/2026.eacl-long.97/) — EACL 2026
-- [**LoopMTP: A looped transformer guided by latent multi-token prediction**](https://arxiv.org/abs/2608.03624) — arXiv 2026
+| Paper Title | Year | Conference/Journal |
+| --- | :---: | :---: |
+| [Closing the Loop: Practical Training Recipes for Looped Language Models](https://arxiv.org/pdf/2610.00673) | 2026 | arXiv |
+| [HRM-Text: Efficient Pretraining Beyond Scaling](https://arxiv.org/pdf/2605.20613) | 2026 | arXiv |
+| [LoopFormer: Elastic-Depth Looped Transformers for Latent Reasoning via Shortcut Modulation](https://openreview.net/pdf?id=RzYXb5YWBs) | 2026 | ICLR |
+| [Scaling Latent Reasoning via Looped Language Models](https://arxiv.org/pdf/2510.25741) | 2026 | arXiv |
+| [Stabilizing Extrapolation in Looped Transformers via Learned Stochastic Stopping](https://openreview.net/forum?id=xExWu1Bhuw) | 2026 | AdaptFM |
+| [Less is More: Recursive Reasoning with Tiny Networks](https://arxiv.org/pdf/2510.04871) | 2025 | arXiv |
+| [Looped Transformers for Length Generalization](https://proceedings.iclr.cc/paper_files/paper/2025/file/25cc3adf8c85f7c70989cb8a97a691a7-Paper-Conference.pdf) | 2025 | ICLR |
+| [Mixture-of-Recursions: Learning Dynamic Recursive Depths for Adaptive Token-Level Computation](https://proceedings.neurips.cc/paper_files/paper/2025/file/8b08bbf8b420faa6eeb4020720582ec7-Paper-Conference.pdf) | 2025 | NeurIPS |
+| [Relaxed Recursive Transformers: Effective Parameter Sharing with Layer-wise LoRA](https://proceedings.iclr.cc/paper_files/paper/2025/file/54d6a55225cebbdc16fbb0e45c5bdf2b-Paper-Conference.pdf) | 2025 | ICLR |
+| [Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach](https://proceedings.neurips.cc/paper_files/paper/2025/file/3b01972cf31e6fa0fe29e4b8b5c2a0a1-Paper-Conference.pdf) | 2025 | NeurIPS |
+| [Teaching Pretrained Language Models to Think Deeper with Retrofitted Recurrence](https://openreview.net/pdf?id=Oq3Xblt0x1) | 2025 | NeurIPS Efficient Reasoning Workshop |
+| [Looped Transformers are Better at Learning Learning Algorithms](https://proceedings.iclr.cc/paper_files/paper/2024/file/b8402301e7f06bdc97a31bfaa653dc32-Paper-Conference.pdf) | 2024 | ICLR |
+| [ALBERT: A Lite BERT for Self-supervised Learning of Language Representations](https://openreview.net/forum?id=H1eA7AEtvS) | 2020 | ICLR |
+| [MobileLLM: optimizing sub-billion parameter language models for on-device use cases](https://proceedings.mlr.press/v235/liu24ce.html) | 2024 | ICML |
+| [Parcae: Scaling Laws For Stable Looped Language Models](https://arxiv.org/abs/2604.12946) | 2026 | arXiv |
+| [Enhancing Auto-regressive Chain-of-Thought through Loop-Aligned Reasoning](https://aclanthology.org/2026.eacl-long.97/) | 2026 | EACL |
+| [LoopMTP: A looped transformer guided by latent multi-token prediction](https://arxiv.org/abs/2608.03624) | 2026 | arXiv |
 
 #### Target alignment
 
 > Structured targets can align reasoning steps with recurrent iterations or with latent sequence positions after recurrence.
 
-- [**Bridging the Gap Between Latent and Explicit Reasoning with Looped Transformers**](https://arxiv.org/pdf/2606.31779) — arXiv 2026
-- [**Enhancing Auto-regressive Chain-of-Thought through Loop-Aligned Reasoning**](https://aclanthology.org/2026.eacl-long.97.pdf) — EACL 2026
-- [**LoopMTP: A looped transformer guided by latent multi-token prediction**](https://arxiv.org/pdf/2608.03624) — arXiv 2026
+| Paper Title | Year | Conference/Journal |
+| --- | :---: | :---: |
+| [Bridging the Gap Between Latent and Explicit Reasoning with Looped Transformers](https://arxiv.org/pdf/2606.31779) | 2026 | arXiv |
+| [Enhancing Auto-regressive Chain-of-Thought through Loop-Aligned Reasoning](https://aclanthology.org/2026.eacl-long.97.pdf) | 2026 | EACL |
+| [LoopMTP: A looped transformer guided by latent multi-token prediction](https://arxiv.org/pdf/2608.03624) | 2026 | arXiv |
 
 #### Loss after state aggregation
 
 > Intermediate states or predictions can be combined before applying a main prediction loss, with auxiliary supervision of individual states in some designs.
 
-- [**LoopMTP: A looped transformer guided by latent multi-token prediction**](https://arxiv.org/pdf/2608.03624) — arXiv 2026
-- [**Universal Transformers**](https://openreview.net/pdf?id=HyzdRiR9Y7) — ICLR 2019
+| Paper Title | Year | Conference/Journal |
+| --- | :---: | :---: |
+| [LoopMTP: A looped transformer guided by latent multi-token prediction](https://arxiv.org/pdf/2608.03624) | 2026 | arXiv |
+| [Universal Transformers](https://openreview.net/pdf?id=HyzdRiR9Y7) | 2019 | ICLR |
 
 #### Allocation objectives
 
 > Ponder costs and exit-distribution regularization shape learned computation budgets. Routing objectives supervise causal token assignments and balance capacity across depths.
 
-- [**Closing the Loop: Practical Training Recipes for Looped Language Models**](https://arxiv.org/pdf/2610.00673) — arXiv 2026
-- [**Scaling Latent Reasoning via Looped Language Models**](https://arxiv.org/pdf/2510.25741) — arXiv 2026
-- [**Stabilizing Extrapolation in Looped Transformers via Learned Stochastic Stopping**](https://openreview.net/forum?id=xExWu1Bhuw) — AdaptFM 2026
-- [**Mixture-of-Recursions: Learning Dynamic Recursive Depths for Adaptive Token-Level Computation**](https://proceedings.neurips.cc/paper_files/paper/2025/file/8b08bbf8b420faa6eeb4020720582ec7-Paper-Conference.pdf) — NeurIPS 2025
-- [**Universal Transformers**](https://openreview.net/pdf?id=HyzdRiR9Y7) — ICLR 2019
+| Paper Title | Year | Conference/Journal |
+| --- | :---: | :---: |
+| [Closing the Loop: Practical Training Recipes for Looped Language Models](https://arxiv.org/pdf/2610.00673) | 2026 | arXiv |
+| [Scaling Latent Reasoning via Looped Language Models](https://arxiv.org/pdf/2510.25741) | 2026 | arXiv |
+| [Stabilizing Extrapolation in Looped Transformers via Learned Stochastic Stopping](https://openreview.net/forum?id=xExWu1Bhuw) | 2026 | AdaptFM |
+| [Mixture-of-Recursions: Learning Dynamic Recursive Depths for Adaptive Token-Level Computation](https://proceedings.neurips.cc/paper_files/paper/2025/file/8b08bbf8b420faa6eeb4020720582ec7-Paper-Conference.pdf) | 2025 | NeurIPS |
+| [Universal Transformers](https://openreview.net/pdf?id=HyzdRiR9Y7) | 2019 | ICLR |
 
 #### Reinforcement objectives
 
 > Policy-gradient objectives can train stopping decisions, while reinforcement learning over recurrent latent trajectories can reward useful intermediate computation and final outputs.
 
-- [**Prioritize the Process, Not Just the Outcome: Rewarding Latent Thought Trajectories Improves Reasoning in Looped Language Models**](https://openreview.net/forum?id=cPAgJwcn3h) — ICML 2026
-- [**Stabilizing Extrapolation in Looped Transformers via Learned Stochastic Stopping**](https://openreview.net/forum?id=xExWu1Bhuw) — AdaptFM 2026
-- [**LoopRPT: Reinforcement Pre-Training for Looped Language Models**](https://arxiv.org/abs/2603.19714) — arXiv 2026
+| Paper Title | Year | Conference/Journal |
+| --- | :---: | :---: |
+| [Prioritize the Process, Not Just the Outcome: Rewarding Latent Thought Trajectories Improves Reasoning in Looped Language Models](https://openreview.net/forum?id=cPAgJwcn3h) | 2026 | ICML |
+| [Stabilizing Extrapolation in Looped Transformers via Learned Stochastic Stopping](https://openreview.net/forum?id=xExWu1Bhuw) | 2026 | AdaptFM |
+| [LoopRPT: Reinforcement Pre-Training for Looped Language Models](https://arxiv.org/abs/2603.19714) | 2026 | arXiv |
 
 ### Gradients and Stability
 
@@ -286,29 +322,35 @@ Appendix D distinguishes parameters constructed to solve a task from parameters 
 
 > Truncated backpropagation limits the recurrent dependencies that receive gradients. TRM-Att, the Transformer variant of Less is More, retains gradients through the final complete recursion of each supervision segment and detaches states between segments. LoopFormer also uses stop-gradient consistency targets between trajectory endpoints.
 
-- [**HRM-Text: Efficient Pretraining Beyond Scaling**](https://arxiv.org/pdf/2605.20613) — arXiv 2026
-- [**LoopFormer: Elastic-Depth Looped Transformers for Latent Reasoning via Shortcut Modulation**](https://openreview.net/pdf?id=RzYXb5YWBs) — ICLR 2026
-- [**Less is More: Recursive Reasoning with Tiny Networks**](https://arxiv.org/pdf/2510.04871) — arXiv 2025
-- [**Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach**](https://proceedings.neurips.cc/paper_files/paper/2025/file/3b01972cf31e6fa0fe29e4b8b5c2a0a1-Paper-Conference.pdf) — NeurIPS 2025
-- [**Teaching Pretrained Language Models to Think Deeper with Retrofitted Recurrence**](https://openreview.net/pdf?id=Oq3Xblt0x1) — NeurIPS Efficient Reasoning Workshop 2025
-- [**Looped Transformers are Better at Learning Learning Algorithms**](https://proceedings.iclr.cc/paper_files/paper/2024/file/b8402301e7f06bdc97a31bfaa653dc32-Paper-Conference.pdf) — ICLR 2024
+| Paper Title | Year | Conference/Journal |
+| --- | :---: | :---: |
+| [HRM-Text: Efficient Pretraining Beyond Scaling](https://arxiv.org/pdf/2605.20613) | 2026 | arXiv |
+| [LoopFormer: Elastic-Depth Looped Transformers for Latent Reasoning via Shortcut Modulation](https://openreview.net/pdf?id=RzYXb5YWBs) | 2026 | ICLR |
+| [Less is More: Recursive Reasoning with Tiny Networks](https://arxiv.org/pdf/2510.04871) | 2025 | arXiv |
+| [Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach](https://proceedings.neurips.cc/paper_files/paper/2025/file/3b01972cf31e6fa0fe29e4b8b5c2a0a1-Paper-Conference.pdf) | 2025 | NeurIPS |
+| [Teaching Pretrained Language Models to Think Deeper with Retrofitted Recurrence](https://openreview.net/pdf?id=Oq3Xblt0x1) | 2025 | NeurIPS Efficient Reasoning Workshop |
+| [Looped Transformers are Better at Learning Learning Algorithms](https://proceedings.iclr.cc/paper_files/paper/2024/file/b8402301e7f06bdc97a31bfaa653dc32-Paper-Conference.pdf) | 2024 | ICLR |
 
 #### Activation storage
 
 > Activation checkpointing reduces memory use by recomputing intermediate activations while preserving gradient propagation through the retained graph.
 
-- [**Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach**](https://proceedings.neurips.cc/paper_files/paper/2025/file/3b01972cf31e6fa0fe29e4b8b5c2a0a1-Paper-Conference.pdf) — NeurIPS 2025
+| Paper Title | Year | Conference/Journal |
+| --- | :---: | :---: |
+| [Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach](https://proceedings.neurips.cc/paper_files/paper/2025/file/3b01972cf31e6fa0fe29e4b8b5c2a0a1-Paper-Conference.pdf) | 2025 | NeurIPS |
 
 #### Stability
 
 > DeepLoop studies how gradients from repeated applications of a shared block accumulate. Fixed-Point Reasoners use damped updates and study convergence under a contraction condition. Other recipes address state norms and premature halting.
 
-- [**Closing the Loop: Practical Training Recipes for Looped Language Models**](https://arxiv.org/pdf/2610.00673) — arXiv 2026
-- [**Parcae: Scaling Laws For Stable Looped Language Models**](https://arxiv.org/abs/2604.12946) — arXiv 2026
-- [**Stabilizing Extrapolation in Looped Transformers via Learned Stochastic Stopping**](https://openreview.net/forum?id=xExWu1Bhuw) — AdaptFM 2026
-- [**Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach**](https://proceedings.neurips.cc/paper_files/paper/2025/file/3b01972cf31e6fa0fe29e4b8b5c2a0a1-Paper-Conference.pdf) — NeurIPS 2025
-- [**DeepLoop: Depth Scaling for Looped Transformers**](https://arxiv.org/abs/2607.13491) — arXiv 2026
-- [**Fixed-Point Reasoners: Stable and Adaptive Deep Looped Transformers**](https://arxiv.org/abs/2606.18206) — arXiv 2026
+| Paper Title | Year | Conference/Journal |
+| --- | :---: | :---: |
+| [Closing the Loop: Practical Training Recipes for Looped Language Models](https://arxiv.org/pdf/2610.00673) | 2026 | arXiv |
+| [Parcae: Scaling Laws For Stable Looped Language Models](https://arxiv.org/abs/2604.12946) | 2026 | arXiv |
+| [Stabilizing Extrapolation in Looped Transformers via Learned Stochastic Stopping](https://openreview.net/forum?id=xExWu1Bhuw) | 2026 | AdaptFM |
+| [Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach](https://proceedings.neurips.cc/paper_files/paper/2025/file/3b01972cf31e6fa0fe29e4b8b5c2a0a1-Paper-Conference.pdf) | 2025 | NeurIPS |
+| [DeepLoop: Depth Scaling for Looped Transformers](https://arxiv.org/abs/2607.13491) | 2026 | arXiv |
+| [Fixed-Point Reasoners: Stable and Adaptive Deep Looped Transformers](https://arxiv.org/abs/2606.18206) | 2026 | arXiv |
 
 ## Inference
 
@@ -322,26 +364,30 @@ Appendix D distinguishes parameters constructed to solve a task from parameters 
 
 > A recurrence budget can be set globally or per request. LoopFormer conditions updates on progress and step size to adapt its trajectory to that budget; some fixed-loop studies instead train separate configurations for each loop count.
 
-- [**LoopCoder-v2: Only Loop Once for Efficient Test-Time Computation Scaling**](https://arxiv.org/abs/2606.18023) — arXiv 2026
-- [**LoopFormer: Elastic-Depth Looped Transformers for Latent Reasoning via Shortcut Modulation**](https://openreview.net/pdf?id=RzYXb5YWBs) — ICLR 2026
-- [**Encode, Think, Decode: Scaling test-time reasoning with recursive latent thoughts**](https://arxiv.org/abs/2510.07358) — arXiv 2025
-- [**Looped Transformers for Length Generalization**](https://proceedings.iclr.cc/paper_files/paper/2025/file/25cc3adf8c85f7c70989cb8a97a691a7-Paper-Conference.pdf) — ICLR 2025
-- [**Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach**](https://proceedings.neurips.cc/paper_files/paper/2025/file/3b01972cf31e6fa0fe29e4b8b5c2a0a1-Paper-Conference.pdf) — NeurIPS 2025
-- [**ALBERT: A Lite BERT for Self-supervised Learning of Language Representations**](https://openreview.net/forum?id=H1eA7AEtvS) — ICLR 2020
-- [**MobileLLM: optimizing sub-billion parameter language models for on-device use cases**](https://proceedings.mlr.press/v235/liu24ce.html) — ICML 2024
+| Paper Title | Year | Conference/Journal |
+| --- | :---: | :---: |
+| [LoopCoder-v2: Only Loop Once for Efficient Test-Time Computation Scaling](https://arxiv.org/abs/2606.18023) | 2026 | arXiv |
+| [LoopFormer: Elastic-Depth Looped Transformers for Latent Reasoning via Shortcut Modulation](https://openreview.net/pdf?id=RzYXb5YWBs) | 2026 | ICLR |
+| [Encode, Think, Decode: Scaling test-time reasoning with recursive latent thoughts](https://arxiv.org/abs/2510.07358) | 2025 | arXiv |
+| [Looped Transformers for Length Generalization](https://proceedings.iclr.cc/paper_files/paper/2025/file/25cc3adf8c85f7c70989cb8a97a691a7-Paper-Conference.pdf) | 2025 | ICLR |
+| [Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach](https://proceedings.neurips.cc/paper_files/paper/2025/file/3b01972cf31e6fa0fe29e4b8b5c2a0a1-Paper-Conference.pdf) | 2025 | NeurIPS |
+| [ALBERT: A Lite BERT for Self-supervised Learning of Language Representations](https://openreview.net/forum?id=H1eA7AEtvS) | 2020 | ICLR |
+| [MobileLLM: optimizing sub-billion parameter language models for on-device use cases](https://proceedings.mlr.press/v235/liu24ce.html) | 2024 | ICML |
 
 #### Adaptive allocation
 
 > Computation can vary across whole sequences or individual tokens according to the input and intermediate states.
 
-- [**Think Harder Where It Matters: Item-Level Adaptive Recursion for Sequential Recommendation**](https://arxiv.org/abs/2610.30128) — arXiv 2026
-- [**Scaling Latent Reasoning via Looped Language Models**](https://arxiv.org/pdf/2510.25741) — arXiv 2026
-- [**Stabilizing Extrapolation in Looped Transformers via Learned Stochastic Stopping**](https://openreview.net/forum?id=xExWu1Bhuw) — AdaptFM 2026
-- [**Inner Thinking Transformer: Leveraging Dynamic Depth Scaling to Foster Adaptive Internal Thinking**](https://aclanthology.org/2025.acl-long.1369/) — ACL 2025
-- [**Investigating Recurrent Transformers with Dynamic Halt**](https://arxiv.org/pdf/2402.00976) — arXiv 2025
-- [**Mixture-of-Recursions: Learning Dynamic Recursive Depths for Adaptive Token-Level Computation**](https://proceedings.neurips.cc/paper_files/paper/2025/file/8b08bbf8b420faa6eeb4020720582ec7-Paper-Conference.pdf) — NeurIPS 2025
-- [**Universal Transformers**](https://openreview.net/pdf?id=HyzdRiR9Y7) — ICLR 2019
-- [**Sparse Universal Transformer**](https://aclanthology.org/2023.emnlp-main.12/) — EMNLP 2023
+| Paper Title | Year | Conference/Journal |
+| --- | :---: | :---: |
+| [Think Harder Where It Matters: Item-Level Adaptive Recursion for Sequential Recommendation](https://arxiv.org/abs/2610.30128) | 2026 | arXiv |
+| [Scaling Latent Reasoning via Looped Language Models](https://arxiv.org/pdf/2510.25741) | 2026 | arXiv |
+| [Stabilizing Extrapolation in Looped Transformers via Learned Stochastic Stopping](https://openreview.net/forum?id=xExWu1Bhuw) | 2026 | AdaptFM |
+| [Inner Thinking Transformer: Leveraging Dynamic Depth Scaling to Foster Adaptive Internal Thinking](https://aclanthology.org/2025.acl-long.1369/) | 2025 | ACL |
+| [Investigating Recurrent Transformers with Dynamic Halt](https://arxiv.org/pdf/2402.00976) | 2025 | arXiv |
+| [Mixture-of-Recursions: Learning Dynamic Recursive Depths for Adaptive Token-Level Computation](https://proceedings.neurips.cc/paper_files/paper/2025/file/8b08bbf8b420faa6eeb4020720582ec7-Paper-Conference.pdf) | 2025 | NeurIPS |
+| [Universal Transformers](https://openreview.net/pdf?id=HyzdRiR9Y7) | 2019 | ICLR |
+| [Sparse Universal Transformer](https://aclanthology.org/2023.emnlp-main.12/) | 2023 | EMNLP |
 
 ### Stopping and Routing
 
@@ -351,22 +397,26 @@ Appendix D distinguishes parameters constructed to solve a task from parameters 
 
 > Learned controllers can accumulate token-wise halting scores, construct exit distributions, or make sequence-level stopping decisions. PALBERT and Ouro use Q-exit to select the first iteration whose cumulative exit probability reaches a threshold. In the released Ouro implementation studied by Vendrell et al., the decoder still executes the remaining iterations. The Less is More entry refers to the TRM-Att configuration.
 
-- [**Think Harder Where It Matters: Item-Level Adaptive Recursion for Sequential Recommendation**](https://arxiv.org/abs/2610.30128) — arXiv 2026
-- [**Closing the Loop: Practical Training Recipes for Looped Language Models**](https://arxiv.org/pdf/2610.00673) — arXiv 2026
-- [**Scaling Latent Reasoning via Looped Language Models**](https://arxiv.org/pdf/2510.25741) — arXiv 2026
-- [**Stabilizing Extrapolation in Looped Transformers via Learned Stochastic Stopping**](https://openreview.net/forum?id=xExWu1Bhuw) — AdaptFM 2026
-- [**Investigating Recurrent Transformers with Dynamic Halt**](https://arxiv.org/pdf/2402.00976) — arXiv 2025
-- [**Less is More: Recursive Reasoning with Tiny Networks**](https://arxiv.org/pdf/2510.04871) — arXiv 2025
-- [**PALBERT: Teaching ALBERT to Ponder**](https://proceedings.neurips.cc/paper_files/paper/2022/file/5a9c1af5f76da0bd37903b6f23e96c74-Paper-Conference.pdf) — NeurIPS 2022
-- [**Universal Transformers**](https://openreview.net/pdf?id=HyzdRiR9Y7) — ICLR 2019
-- [**Memory-Efficient Looped Transformer: Decoupling Compute from Memory in Looped Language Models**](https://arxiv.org/abs/2605.07721) — arXiv 2026
+| Paper Title | Year | Conference/Journal |
+| --- | :---: | :---: |
+| [Think Harder Where It Matters: Item-Level Adaptive Recursion for Sequential Recommendation](https://arxiv.org/abs/2610.30128) | 2026 | arXiv |
+| [Closing the Loop: Practical Training Recipes for Looped Language Models](https://arxiv.org/pdf/2610.00673) | 2026 | arXiv |
+| [Scaling Latent Reasoning via Looped Language Models](https://arxiv.org/pdf/2510.25741) | 2026 | arXiv |
+| [Stabilizing Extrapolation in Looped Transformers via Learned Stochastic Stopping](https://openreview.net/forum?id=xExWu1Bhuw) | 2026 | AdaptFM |
+| [Investigating Recurrent Transformers with Dynamic Halt](https://arxiv.org/pdf/2402.00976) | 2025 | arXiv |
+| [Less is More: Recursive Reasoning with Tiny Networks](https://arxiv.org/pdf/2510.04871) | 2025 | arXiv |
+| [PALBERT: Teaching ALBERT to Ponder](https://proceedings.neurips.cc/paper_files/paper/2022/file/5a9c1af5f76da0bd37903b6f23e96c74-Paper-Conference.pdf) | 2022 | NeurIPS |
+| [Universal Transformers](https://openreview.net/pdf?id=HyzdRiR9Y7) | 2019 | ICLR |
+| [Memory-Efficient Looped Transformer: Decoupling Compute from Memory in Looped Language Models](https://arxiv.org/abs/2605.07721) | 2026 | arXiv |
 
 #### Routing
 
 > MoR token-choice policies assign depth in advance, while expert-choice policies select tokens for further updates at successive recurrences. ITT adaptively routes tokens for additional computation within designated layers.
 
-- [**Inner Thinking Transformer: Leveraging Dynamic Depth Scaling to Foster Adaptive Internal Thinking**](https://aclanthology.org/2025.acl-long.1369/) — ACL 2025
-- [**Mixture-of-Recursions: Learning Dynamic Recursive Depths for Adaptive Token-Level Computation**](https://proceedings.neurips.cc/paper_files/paper/2025/file/8b08bbf8b420faa6eeb4020720582ec7-Paper-Conference.pdf) — NeurIPS 2025
+| Paper Title | Year | Conference/Journal |
+| --- | :---: | :---: |
+| [Inner Thinking Transformer: Leveraging Dynamic Depth Scaling to Foster Adaptive Internal Thinking](https://aclanthology.org/2025.acl-long.1369/) | 2025 | ACL |
+| [Mixture-of-Recursions: Learning Dynamic Recursive Depths for Adaptive Token-Level Computation](https://proceedings.neurips.cc/paper_files/paper/2025/file/8b08bbf8b420faa6eeb4020720582ec7-Paper-Conference.pdf) | 2025 | NeurIPS |
 
 <a name="post-hoc-stopping"></a>
 
@@ -374,18 +424,22 @@ Appendix D distinguishes parameters constructed to solve a task from parameters 
 
 > Huginn can stop when consecutive predictions change little. PABEE on ALBERT exits after consecutive classifiers agree for a specified number of steps. Both rules can be evaluated while the model is running.
 
-- [**Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach**](https://proceedings.neurips.cc/paper_files/paper/2025/file/3b01972cf31e6fa0fe29e4b8b5c2a0a1-Paper-Conference.pdf) — NeurIPS 2025
-- [**BERT Loses Patience: Fast and Robust Inference with Early Exit**](https://proceedings.neurips.cc/paper_files/paper/2020/file/d4dd111a4fd973394238aca5c05bebe3-Paper.pdf) — NeurIPS 2020
-- [**Sparse Universal Transformer**](https://aclanthology.org/2023.emnlp-main.12/) — EMNLP 2023
-- [**Two-Scale Latent Dynamics for Recurrent-Depth Transformers**](https://arxiv.org/abs/2509.23314) — arXiv 2025
+| Paper Title | Year | Conference/Journal |
+| --- | :---: | :---: |
+| [Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach](https://proceedings.neurips.cc/paper_files/paper/2025/file/3b01972cf31e6fa0fe29e4b8b5c2a0a1-Paper-Conference.pdf) | 2025 | NeurIPS |
+| [BERT Loses Patience: Fast and Robust Inference with Early Exit](https://proceedings.neurips.cc/paper_files/paper/2020/file/d4dd111a4fd973394238aca5c05bebe3-Paper.pdf) | 2020 | NeurIPS |
+| [Sparse Universal Transformer](https://aclanthology.org/2023.emnlp-main.12/) | 2023 | EMNLP |
+| [Two-Scale Latent Dynamics for Recurrent-Depth Transformers](https://arxiv.org/abs/2509.23314) | 2025 | arXiv |
 
 #### Output selection and halting diagnostics
 
 > Confidence-based selection can choose a prediction after executing a bounded trajectory. Oracle selection across iterations helps diagnose the potential of intermediate outputs, while a learned policy can select outputs during execution. Computation savings require skipping subsequent updates.
 
-- [**Think Harder Where It Matters: Item-Level Adaptive Recursion for Sequential Recommendation**](https://arxiv.org/abs/2610.30128) — arXiv 2026
-- [**Stabilizing Extrapolation in Looped Transformers via Learned Stochastic Stopping**](https://openreview.net/forum?id=xExWu1Bhuw) — AdaptFM 2026
-- [**Looped Transformers for Length Generalization**](https://proceedings.iclr.cc/paper_files/paper/2025/file/25cc3adf8c85f7c70989cb8a97a691a7-Paper-Conference.pdf) — ICLR 2025
+| Paper Title | Year | Conference/Journal |
+| --- | :---: | :---: |
+| [Think Harder Where It Matters: Item-Level Adaptive Recursion for Sequential Recommendation](https://arxiv.org/abs/2610.30128) | 2026 | arXiv |
+| [Stabilizing Extrapolation in Looped Transformers via Learned Stochastic Stopping](https://openreview.net/forum?id=xExWu1Bhuw) | 2026 | AdaptFM |
+| [Looped Transformers for Length Generalization](https://proceedings.iclr.cc/paper_files/paper/2025/file/25cc3adf8c85f7c70989cb8a97a691a7-Paper-Conference.pdf) | 2025 | ICLR |
 
 ### Attention Context and Execution
 
@@ -395,47 +449,59 @@ Appendix D distinguishes parameters constructed to solve a task from parameters 
 
 > Attention can retain depth-specific key–value states or reuse cached states across recurrences; shared weights alone do not imply shared KVs.
 
-- [**Memory-Efficient Looped Transformer: Decoupling Compute from Memory in Looped Language Models**](https://arxiv.org/pdf/2605.07721) — arXiv 2026
-- [**Scaling Latent Reasoning via Looped Language Models**](https://arxiv.org/pdf/2510.25741) — arXiv 2026
-- [**Mixture-of-Recursions: Learning Dynamic Recursive Depths for Adaptive Token-Level Computation**](https://proceedings.neurips.cc/paper_files/paper/2025/file/8b08bbf8b420faa6eeb4020720582ec7-Paper-Conference.pdf) — NeurIPS 2025
-- [**Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach**](https://proceedings.neurips.cc/paper_files/paper/2025/file/3b01972cf31e6fa0fe29e4b8b5c2a0a1-Paper-Conference.pdf) — NeurIPS 2025
+| Paper Title | Year | Conference/Journal |
+| --- | :---: | :---: |
+| [Memory-Efficient Looped Transformer: Decoupling Compute from Memory in Looped Language Models](https://arxiv.org/pdf/2605.07721) | 2026 | arXiv |
+| [Scaling Latent Reasoning via Looped Language Models](https://arxiv.org/pdf/2510.25741) | 2026 | arXiv |
+| [Mixture-of-Recursions: Learning Dynamic Recursive Depths for Adaptive Token-Level Computation](https://proceedings.neurips.cc/paper_files/paper/2025/file/8b08bbf8b420faa6eeb4020720582ec7-Paper-Conference.pdf) | 2025 | NeurIPS |
+| [Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach](https://proceedings.neurips.cc/paper_files/paper/2025/file/3b01972cf31e6fa0fe29e4b8b5c2a0a1-Paper-Conference.pdf) | 2025 | NeurIPS |
 
 #### KV transformations
 
 > Gated aggregation and compressed representations reduce cache storage while changing how recurrent information is supplied to attention.
 
-- [**Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents**](https://arxiv.org/abs/2611.39694) — arXiv 2026
-- [**Looped Latent Attention: Cross-Loop KV Compression for Looped Transformers**](https://arxiv.org/pdf/2607.15456) — arXiv 2026
-- [**Memory-Efficient Looped Transformer: Decoupling Compute from Memory in Looped Language Models**](https://arxiv.org/pdf/2605.07721) — arXiv 2026
+| Paper Title | Year | Conference/Journal |
+| --- | :---: | :---: |
+| [Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents](https://arxiv.org/abs/2611.39694) | 2026 | arXiv |
+| [Looped Latent Attention: Cross-Loop KV Compression for Looped Transformers](https://arxiv.org/pdf/2607.15456) | 2026 | arXiv |
+| [Memory-Efficient Looped Transformer: Decoupling Compute from Memory in Looped Language Models](https://arxiv.org/pdf/2605.07721) | 2026 | arXiv |
 
 #### Depth-wise batching
 
 > DepthCharge groups ready applications of the shared core across recurrence indices. Its reported throughput measurements replay recorded exit decisions on an H100.
 
-- [**Depth-adaptive Inference of Looped Language Models via Continuous Depth Batching**](https://arxiv.org/pdf/2608.09444) — arXiv 2026
-- [**Mixture-of-Recursions: Learning Dynamic Recursive Depths for Adaptive Token-Level Computation**](https://proceedings.neurips.cc/paper_files/paper/2025/file/8b08bbf8b420faa6eeb4020720582ec7-Paper-Conference.pdf) — NeurIPS 2025
-- [**Relaxed Recursive Transformers: Effective Parameter Sharing with Layer-wise LoRA**](https://proceedings.iclr.cc/paper_files/paper/2025/file/54d6a55225cebbdc16fbb0e45c5bdf2b-Paper-Conference.pdf) — ICLR 2025
+| Paper Title | Year | Conference/Journal |
+| --- | :---: | :---: |
+| [Depth-adaptive Inference of Looped Language Models via Continuous Depth Batching](https://arxiv.org/pdf/2608.09444) | 2026 | arXiv |
+| [Mixture-of-Recursions: Learning Dynamic Recursive Depths for Adaptive Token-Level Computation](https://proceedings.neurips.cc/paper_files/paper/2025/file/8b08bbf8b420faa6eeb4020720582ec7-Paper-Conference.pdf) | 2025 | NeurIPS |
+| [Relaxed Recursive Transformers: Effective Parameter Sharing with Layer-wise LoRA](https://proceedings.iclr.cc/paper_files/paper/2025/file/54d6a55225cebbdc16fbb0e45c5bdf2b-Paper-Conference.pdf) | 2025 | ICLR |
 
 #### Verified drafting
 
 > Shallow recurrent states propose tokens that deeper computation verifies. Speculative decoding uses verification and correction to preserve the decoding distribution of the full-depth target model.
 
-- [**LoopCache: Accelerating Long-Context Self-Speculative Decoding for Looped Transformers**](https://arxiv.org/abs/2611.24301) — arXiv 2026
-- [**LoopSpec: Pipelined Self-Speculative Decoding for Looped Transformers**](https://arxiv.org/pdf/2609.17184) — arXiv 2026
+| Paper Title | Year | Conference/Journal |
+| --- | :---: | :---: |
+| [LoopCache: Accelerating Long-Context Self-Speculative Decoding for Looped Transformers](https://arxiv.org/abs/2611.24301) | 2026 | arXiv |
+| [LoopSpec: Pipelined Self-Speculative Decoding for Looped Transformers](https://arxiv.org/pdf/2609.17184) | 2026 | arXiv |
 
 #### Parallel execution across loops
 
 > Parallel Loop Transformer and LoopCoder-v2 overlap recurrent stages. Geiping et al. also study a sampler that generates a new token while refining earlier latent states.
 
-- [**LoopCoder-v2: Only Loop Once for Efficient Test-Time Computation Scaling**](https://arxiv.org/abs/2606.18023) — arXiv 2026
-- [**Parallel Loop Transformer for Efficient Test-Time Computation Scaling**](https://arxiv.org/abs/2510.24824) — arXiv 2025
-- [**Efficient Parallel Samplers for Recurrent-Depth Models and Their Connection to Diffusion Language Models**](https://arxiv.org/abs/2510.14961) — arXiv 2025
+| Paper Title | Year | Conference/Journal |
+| --- | :---: | :---: |
+| [LoopCoder-v2: Only Loop Once for Efficient Test-Time Computation Scaling](https://arxiv.org/abs/2606.18023) | 2026 | arXiv |
+| [Parallel Loop Transformer for Efficient Test-Time Computation Scaling](https://arxiv.org/abs/2510.24824) | 2025 | arXiv |
+| [Efficient Parallel Samplers for Recurrent-Depth Models and Their Connection to Diffusion Language Models](https://arxiv.org/abs/2510.14961) | 2025 | arXiv |
 
 ## Further reading
 
 An additional paper from the repository’s reading list examines how the choice of readout affects intermediate predictions.
 
-- [**Dense Supervision Is Not Enough: The Readout Blind Spot in Looped Language Models**](https://arxiv.org/abs/2606.24898) — arXiv 2026
+| Paper Title | Year | Conference/Journal |
+| --- | :---: | :---: |
+| [Dense Supervision Is Not Enough: The Readout Blind Spot in Looped Language Models](https://arxiv.org/abs/2606.24898) | 2026 | arXiv |
 
 ## Citation
 
