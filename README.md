@@ -381,6 +381,7 @@ Appendix D distinguishes parameters constructed to solve a task from parameters 
 | Paper Title | Year | Conference/Journal |
 | --- | :---: | :---: |
 | [Think Harder Where It Matters: Item-Level Adaptive Recursion for Sequential Recommendation](https://arxiv.org/abs/2610.30128) | 2026 | arXiv |
+| [LEV: Thinking Fast and Deep with Looped Decision Models](https://arxiv.org/abs/2610.20951) | 2026 | arXiv |
 | [Scaling Latent Reasoning via Looped Language Models](https://arxiv.org/pdf/2510.25741) | 2026 | arXiv |
 | [Stabilizing Extrapolation in Looped Transformers via Learned Stochastic Stopping](https://openreview.net/forum?id=xExWu1Bhuw) | 2026 | AdaptFM |
 | [Inner Thinking Transformer: Leveraging Dynamic Depth Scaling to Foster Adaptive Internal Thinking](https://aclanthology.org/2025.acl-long.1369/) | 2025 | ACL |
