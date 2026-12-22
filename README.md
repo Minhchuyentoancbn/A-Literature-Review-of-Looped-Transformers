@@ -53,20 +53,20 @@ Appendix D distinguishes parameters constructed to solve a task from parameters 
 
 | Paper Title | Year | Conference/Journal |
 | --- | :---: | :---: |
+| [Scaling Latent Reasoning via Looped Language Models](https://arxiv.org/abs/2510.25741) | 2026 | arXiv |
+| [Parcae: Scaling Laws For Stable Looped Language Models](https://arxiv.org/abs/2604.12946) | 2026 | arXiv |
 | [Inner Thinking Transformer: Leveraging Dynamic Depth Scaling to Foster Adaptive Internal Thinking](https://aclanthology.org/2025.acl-long.1369/) | 2025 | ACL |
 | [Relaxed Recursive Transformers: Effective Parameter Sharing with Layer-wise LoRA](https://proceedings.iclr.cc/paper_files/paper/2025/file/54d6a55225cebbdc16fbb0e45c5bdf2b-Paper-Conference.pdf) | 2025 | ICLR |
 | [RingFormer: Rethinking Recurrent Transformer with Adaptive Level Signals](https://aclanthology.org/2025.findings-emnlp.1182/) | 2025 | EMNLP |
+| [Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach](https://proceedings.neurips.cc/paper_files/paper/2025/file/3b01972cf31e6fa0fe29e4b8b5c2a0a1-Paper-Conference.pdf) | 2025 | NeurIPS |
+| [Mixture-of-Recursions: Learning Dynamic Recursive Depths for Adaptive Token-Level Computation](https://proceedings.neurips.cc/paper_files/paper/2025/file/8b08bbf8b420faa6eeb4020720582ec7-Paper-Conference.pdf) | 2025 | NeurIPS |
 | [MoEUT: Mixture-of-Experts Universal Transformers](https://proceedings.neurips.cc/paper_files/paper/2024/file/321387ba926b8e58d3591c0aeb52ffc2-Paper-Conference.pdf) | 2024 | NeurIPS |
+| [MobileLLM: optimizing sub-billion parameter language models for on-device use cases](https://proceedings.mlr.press/v235/liu24ce.html) | 2024 | ICML |
 | [Looped Transformers as Programmable Computers](https://proceedings.mlr.press/v202/giannou23a.html) | 2023 | ICML |
 | [Recurrent multiple shared layers in Depth for Neural Machine Translation](https://arxiv.org/abs/2108.10417) | 2021 | arXiv |
 | [ALBERT: A Lite BERT for Self-supervised Learning of Language Representations](https://openreview.net/pdf?id=H1eA7AEtvS) | 2020 | ICLR |
 | [Recurrent stacking of layers for compact neural machine translation models](https://ojs.aaai.org/index.php/AAAI/article/view/4590) | 2019 | AAAI |
 | [Universal Transformers](https://openreview.net/pdf?id=HyzdRiR9Y7) | 2019 | ICLR |
-| [MobileLLM: optimizing sub-billion parameter language models for on-device use cases](https://proceedings.mlr.press/v235/liu24ce.html) | 2024 | ICML |
-| [Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach](https://proceedings.neurips.cc/paper_files/paper/2025/file/3b01972cf31e6fa0fe29e4b8b5c2a0a1-Paper-Conference.pdf) | 2025 | NeurIPS |
-| [Mixture-of-Recursions: Learning Dynamic Recursive Depths for Adaptive Token-Level Computation](https://proceedings.neurips.cc/paper_files/paper/2025/file/8b08bbf8b420faa6eeb4020720582ec7-Paper-Conference.pdf) | 2025 | NeurIPS |
-| [Scaling Latent Reasoning via Looped Language Models](https://arxiv.org/abs/2510.25741) | 2026 | arXiv |
-| [Parcae: Scaling Laws For Stable Looped Language Models](https://arxiv.org/abs/2604.12946) | 2026 | arXiv |
 
 #### Placement and order
 
@@ -103,13 +103,13 @@ Appendix D distinguishes parameters constructed to solve a task from parameters 
 
 | Paper Title | Year | Conference/Journal |
 | --- | :---: | :---: |
+| [Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach](https://proceedings.neurips.cc/paper_files/paper/2025/file/3b01972cf31e6fa0fe29e4b8b5c2a0a1-Paper-Conference.pdf) | 2025 | NeurIPS |
 | [MoEUT: Mixture-of-Experts Universal Transformers](https://proceedings.neurips.cc/paper_files/paper/2024/file/321387ba926b8e58d3591c0aeb52ffc2-Paper-Conference.pdf) | 2024 | NeurIPS |
+| [MobileLLM: optimizing sub-billion parameter language models for on-device use cases](https://proceedings.mlr.press/v235/liu24ce.html) | 2024 | ICML |
 | [Subformer: Exploring Weight Sharing for Parameter Efficiency in Generative Transformers](https://aclanthology.org/2021.findings-emnlp.344.pdf) | 2021 | EMNLP |
 | [ALBERT: A Lite BERT for Self-supervised Learning of Language Representations](https://openreview.net/pdf?id=H1eA7AEtvS) | 2020 | ICLR |
 | [Universal Transformers](https://openreview.net/pdf?id=HyzdRiR9Y7) | 2019 | ICLR |
-| [MobileLLM: optimizing sub-billion parameter language models for on-device use cases](https://proceedings.mlr.press/v235/liu24ce.html) | 2024 | ICML |
 | [Recurrent stacking of layers for compact neural machine translation models](https://ojs.aaai.org/index.php/AAAI/article/view/4590) | 2019 | AAAI |
-| [Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach](https://proceedings.neurips.cc/paper_files/paper/2025/file/3b01972cf31e6fa0fe29e4b8b5c2a0a1-Paper-Conference.pdf) | 2025 | NeurIPS |
 
 #### Iteration-specific parameters
 
@@ -225,13 +225,13 @@ Appendix D distinguishes parameters constructed to solve a task from parameters 
 | [LoopMTP: A looped transformer guided by latent multi-token prediction](https://arxiv.org/pdf/2608.03624) | 2026 | arXiv |
 | [Parcae: Scaling Laws For Stable Looped Language Models](https://arxiv.org/abs/2604.12946) | 2026 | arXiv |
 | [Stabilizing Extrapolation in Looped Transformers via Learned Stochastic Stopping](https://openreview.net/forum?id=xExWu1Bhuw) | 2026 | AdaptFM |
+| [Scaling Latent Reasoning via Looped Language Models](https://arxiv.org/abs/2510.25741) | 2026 | arXiv |
+| [Loop, Think, & Generalize: Implicit Reasoning in Recurrent-Depth Transformers](https://openreview.net/forum?id=8fz7WRThKL) | 2026 | COLM |
 | [Encode, Think, Decode: Scaling test-time reasoning with recursive latent thoughts](https://arxiv.org/abs/2510.07358) | 2025 | arXiv |
 | [Mixture-of-Recursions: Learning Dynamic Recursive Depths for Adaptive Token-Level Computation](https://proceedings.neurips.cc/paper_files/paper/2025/file/8b08bbf8b420faa6eeb4020720582ec7-Paper-Conference.pdf) | 2025 | NeurIPS |
 | [Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach](https://proceedings.neurips.cc/paper_files/paper/2025/file/3b01972cf31e6fa0fe29e4b8b5c2a0a1-Paper-Conference.pdf) | 2025 | NeurIPS |
-| [ALBERT: A Lite BERT for Self-supervised Learning of Language Representations](https://openreview.net/forum?id=H1eA7AEtvS) | 2020 | ICLR |
 | [MobileLLM: optimizing sub-billion parameter language models for on-device use cases](https://proceedings.mlr.press/v235/liu24ce.html) | 2024 | ICML |
-| [Scaling Latent Reasoning via Looped Language Models](https://arxiv.org/abs/2510.25741) | 2026 | arXiv |
-| [Loop, Think, & Generalize: Implicit Reasoning in Recurrent-Depth Transformers](https://openreview.net/forum?id=8fz7WRThKL) | 2026 | COLM |
+| [ALBERT: A Lite BERT for Self-supervised Learning of Language Representations](https://openreview.net/forum?id=H1eA7AEtvS) | 2020 | ICLR |
 
 #### Depth variation
 
@@ -260,6 +260,9 @@ Appendix D distinguishes parameters constructed to solve a task from parameters 
 | [LoopFormer: Elastic-Depth Looped Transformers for Latent Reasoning via Shortcut Modulation](https://openreview.net/pdf?id=RzYXb5YWBs) | 2026 | ICLR |
 | [Scaling Latent Reasoning via Looped Language Models](https://arxiv.org/pdf/2510.25741) | 2026 | arXiv |
 | [Stabilizing Extrapolation in Looped Transformers via Learned Stochastic Stopping](https://openreview.net/forum?id=xExWu1Bhuw) | 2026 | AdaptFM |
+| [Parcae: Scaling Laws For Stable Looped Language Models](https://arxiv.org/abs/2604.12946) | 2026 | arXiv |
+| [Enhancing Auto-regressive Chain-of-Thought through Loop-Aligned Reasoning](https://aclanthology.org/2026.eacl-long.97/) | 2026 | EACL |
+| [LoopMTP: A looped transformer guided by latent multi-token prediction](https://arxiv.org/abs/2608.03624) | 2026 | arXiv |
 | [Less is More: Recursive Reasoning with Tiny Networks](https://arxiv.org/pdf/2510.04871) | 2025 | arXiv |
 | [Looped Transformers for Length Generalization](https://proceedings.iclr.cc/paper_files/paper/2025/file/25cc3adf8c85f7c70989cb8a97a691a7-Paper-Conference.pdf) | 2025 | ICLR |
 | [Mixture-of-Recursions: Learning Dynamic Recursive Depths for Adaptive Token-Level Computation](https://proceedings.neurips.cc/paper_files/paper/2025/file/8b08bbf8b420faa6eeb4020720582ec7-Paper-Conference.pdf) | 2025 | NeurIPS |
@@ -267,11 +270,8 @@ Appendix D distinguishes parameters constructed to solve a task from parameters 
 | [Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach](https://proceedings.neurips.cc/paper_files/paper/2025/file/3b01972cf31e6fa0fe29e4b8b5c2a0a1-Paper-Conference.pdf) | 2025 | NeurIPS |
 | [Teaching Pretrained Language Models to Think Deeper with Retrofitted Recurrence](https://openreview.net/pdf?id=Oq3Xblt0x1) | 2025 | NeurIPS Efficient Reasoning Workshop |
 | [Looped Transformers are Better at Learning Learning Algorithms](https://proceedings.iclr.cc/paper_files/paper/2024/file/b8402301e7f06bdc97a31bfaa653dc32-Paper-Conference.pdf) | 2024 | ICLR |
-| [ALBERT: A Lite BERT for Self-supervised Learning of Language Representations](https://openreview.net/forum?id=H1eA7AEtvS) | 2020 | ICLR |
 | [MobileLLM: optimizing sub-billion parameter language models for on-device use cases](https://proceedings.mlr.press/v235/liu24ce.html) | 2024 | ICML |
-| [Parcae: Scaling Laws For Stable Looped Language Models](https://arxiv.org/abs/2604.12946) | 2026 | arXiv |
-| [Enhancing Auto-regressive Chain-of-Thought through Loop-Aligned Reasoning](https://aclanthology.org/2026.eacl-long.97/) | 2026 | EACL |
-| [LoopMTP: A looped transformer guided by latent multi-token prediction](https://arxiv.org/abs/2608.03624) | 2026 | arXiv |
+| [ALBERT: A Lite BERT for Self-supervised Learning of Language Representations](https://openreview.net/forum?id=H1eA7AEtvS) | 2020 | ICLR |
 
 #### Target alignment
 
@@ -348,9 +348,9 @@ Appendix D distinguishes parameters constructed to solve a task from parameters 
 | [Closing the Loop: Practical Training Recipes for Looped Language Models](https://arxiv.org/pdf/2610.00673) | 2026 | arXiv |
 | [Parcae: Scaling Laws For Stable Looped Language Models](https://arxiv.org/abs/2604.12946) | 2026 | arXiv |
 | [Stabilizing Extrapolation in Looped Transformers via Learned Stochastic Stopping](https://openreview.net/forum?id=xExWu1Bhuw) | 2026 | AdaptFM |
-| [Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach](https://proceedings.neurips.cc/paper_files/paper/2025/file/3b01972cf31e6fa0fe29e4b8b5c2a0a1-Paper-Conference.pdf) | 2025 | NeurIPS |
 | [DeepLoop: Depth Scaling for Looped Transformers](https://arxiv.org/abs/2607.13491) | 2026 | arXiv |
 | [Fixed-Point Reasoners: Stable and Adaptive Deep Looped Transformers](https://arxiv.org/abs/2606.18206) | 2026 | arXiv |
+| [Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach](https://proceedings.neurips.cc/paper_files/paper/2025/file/3b01972cf31e6fa0fe29e4b8b5c2a0a1-Paper-Conference.pdf) | 2025 | NeurIPS |
 
 ## Inference
 
@@ -371,8 +371,8 @@ Appendix D distinguishes parameters constructed to solve a task from parameters 
 | [Encode, Think, Decode: Scaling test-time reasoning with recursive latent thoughts](https://arxiv.org/abs/2510.07358) | 2025 | arXiv |
 | [Looped Transformers for Length Generalization](https://proceedings.iclr.cc/paper_files/paper/2025/file/25cc3adf8c85f7c70989cb8a97a691a7-Paper-Conference.pdf) | 2025 | ICLR |
 | [Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach](https://proceedings.neurips.cc/paper_files/paper/2025/file/3b01972cf31e6fa0fe29e4b8b5c2a0a1-Paper-Conference.pdf) | 2025 | NeurIPS |
-| [ALBERT: A Lite BERT for Self-supervised Learning of Language Representations](https://openreview.net/forum?id=H1eA7AEtvS) | 2020 | ICLR |
 | [MobileLLM: optimizing sub-billion parameter language models for on-device use cases](https://proceedings.mlr.press/v235/liu24ce.html) | 2024 | ICML |
+| [ALBERT: A Lite BERT for Self-supervised Learning of Language Representations](https://openreview.net/forum?id=H1eA7AEtvS) | 2020 | ICLR |
 
 #### Adaptive allocation
 
@@ -387,8 +387,8 @@ Appendix D distinguishes parameters constructed to solve a task from parameters 
 | [Inner Thinking Transformer: Leveraging Dynamic Depth Scaling to Foster Adaptive Internal Thinking](https://aclanthology.org/2025.acl-long.1369/) | 2025 | ACL |
 | [Investigating Recurrent Transformers with Dynamic Halt](https://arxiv.org/pdf/2402.00976) | 2025 | arXiv |
 | [Mixture-of-Recursions: Learning Dynamic Recursive Depths for Adaptive Token-Level Computation](https://proceedings.neurips.cc/paper_files/paper/2025/file/8b08bbf8b420faa6eeb4020720582ec7-Paper-Conference.pdf) | 2025 | NeurIPS |
-| [Universal Transformers](https://openreview.net/pdf?id=HyzdRiR9Y7) | 2019 | ICLR |
 | [Sparse Universal Transformer](https://aclanthology.org/2023.emnlp-main.12/) | 2023 | EMNLP |
+| [Universal Transformers](https://openreview.net/pdf?id=HyzdRiR9Y7) | 2019 | ICLR |
 
 ### Stopping and Routing
 
@@ -404,11 +404,11 @@ Appendix D distinguishes parameters constructed to solve a task from parameters 
 | [Closing the Loop: Practical Training Recipes for Looped Language Models](https://arxiv.org/pdf/2610.00673) | 2026 | arXiv |
 | [Scaling Latent Reasoning via Looped Language Models](https://arxiv.org/pdf/2510.25741) | 2026 | arXiv |
 | [Stabilizing Extrapolation in Looped Transformers via Learned Stochastic Stopping](https://openreview.net/forum?id=xExWu1Bhuw) | 2026 | AdaptFM |
+| [Memory-Efficient Looped Transformer: Decoupling Compute from Memory in Looped Language Models](https://arxiv.org/abs/2605.07721) | 2026 | arXiv |
 | [Investigating Recurrent Transformers with Dynamic Halt](https://arxiv.org/pdf/2402.00976) | 2025 | arXiv |
 | [Less is More: Recursive Reasoning with Tiny Networks](https://arxiv.org/pdf/2510.04871) | 2025 | arXiv |
 | [PALBERT: Teaching ALBERT to Ponder](https://proceedings.neurips.cc/paper_files/paper/2022/file/5a9c1af5f76da0bd37903b6f23e96c74-Paper-Conference.pdf) | 2022 | NeurIPS |
 | [Universal Transformers](https://openreview.net/pdf?id=HyzdRiR9Y7) | 2019 | ICLR |
-| [Memory-Efficient Looped Transformer: Decoupling Compute from Memory in Looped Language Models](https://arxiv.org/abs/2605.07721) | 2026 | arXiv |
 
 #### Routing
 
@@ -428,9 +428,9 @@ Appendix D distinguishes parameters constructed to solve a task from parameters 
 | Paper Title | Year | Conference/Journal |
 | --- | :---: | :---: |
 | [Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach](https://proceedings.neurips.cc/paper_files/paper/2025/file/3b01972cf31e6fa0fe29e4b8b5c2a0a1-Paper-Conference.pdf) | 2025 | NeurIPS |
-| [BERT Loses Patience: Fast and Robust Inference with Early Exit](https://proceedings.neurips.cc/paper_files/paper/2020/file/d4dd111a4fd973394238aca5c05bebe3-Paper.pdf) | 2020 | NeurIPS |
-| [Sparse Universal Transformer](https://aclanthology.org/2023.emnlp-main.12/) | 2023 | EMNLP |
 | [Two-Scale Latent Dynamics for Recurrent-Depth Transformers](https://arxiv.org/abs/2509.23314) | 2025 | arXiv |
+| [Sparse Universal Transformer](https://aclanthology.org/2023.emnlp-main.12/) | 2023 | EMNLP |
+| [BERT Loses Patience: Fast and Robust Inference with Early Exit](https://proceedings.neurips.cc/paper_files/paper/2020/file/d4dd111a4fd973394238aca5c05bebe3-Paper.pdf) | 2020 | NeurIPS |
 
 #### Output selection and halting diagnostics
 
