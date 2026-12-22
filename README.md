@@ -473,6 +473,7 @@ Appendix D distinguishes parameters constructed to solve a task from parameters 
 
 | Paper Title | Year | Conference/Journal |
 | --- | :---: | :---: |
+| [Not All Loops Cost the Same: Phase-Dependent Depth for Serving Looped Transformers](https://arxiv.org/abs/2611.07211) | 2026 | arXiv |
 | [Depth-adaptive Inference of Looped Language Models via Continuous Depth Batching](https://arxiv.org/pdf/2608.09444) | 2026 | arXiv |
 | [Mixture-of-Recursions: Learning Dynamic Recursive Depths for Adaptive Token-Level Computation](https://proceedings.neurips.cc/paper_files/paper/2025/file/8b08bbf8b420faa6eeb4020720582ec7-Paper-Conference.pdf) | 2025 | NeurIPS |
 | [Relaxed Recursive Transformers: Effective Parameter Sharing with Layer-wise LoRA](https://proceedings.iclr.cc/paper_files/paper/2025/file/54d6a55225cebbdc16fbb0e45c5bdf2b-Paper-Conference.pdf) | 2025 | ICLR |
